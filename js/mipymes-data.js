@@ -51,6 +51,47 @@
 const MIPYMES_DATA = [
 
     {
+        nombre: "La Nonna Goya Eventos",
+        categoria: "Organización de eventos",
+        verificada: true,
+
+        descripcion:
+            "Empresa especializada en la planificación y producción integral de eventos sociales y corporativos, con servicios de catering, bebidas, personal, alquileres y coordinación general.",
+
+        descripcionLarga: [
+            "La Nonna Goya Eventos nació en julio de 2018, de la mano de María José López Insfrán, con el propósito de ofrecer un servicio profesional de organización de eventos. Desde sus inicios, el emprendimiento fue creciendo hasta convertirse en una empresa dedicada a la planificación, organización y producción de encuentros sociales y corporativos, acompañando a sus clientes desde las primeras etapas hasta la realización de cada celebración.",
+            "Su propuesta incluye organización integral, catering, bebidas, personal de servicio, alquiler de equipamientos, vajillería y coordinación general, además del servicio de Wedding Planner para bodas. Su principal diferencial es centralizar distintas soluciones en un solo equipo, facilitando la experiencia de cada cliente. De cara al futuro, busca fortalecer su servicio de catering, ampliar su capacidad operativa y consolidarse como referente en la producción de eventos en Paraguay."
+        ],
+
+        ubicacion: "Asunción, Paraguay",
+
+        whatsapp: "595985193830",
+
+        instagram: "https://www.instagram.com/lanonnagoya.eventos/",
+
+        productoImagen:
+            "./assets/img/la-nonna/principal.jpeg",
+
+        perfilImagen:
+            "./assets/img/la-nonna/perfil.jpeg",
+
+        fotosCarrusel: [
+            "./assets/img/la-nonna/principal.jpeg",
+            "./assets/img/la-nonna/2.jpeg",
+            "./assets/img/la-nonna/3.jpeg",
+            "./assets/img/la-nonna/4.jpeg",
+            "./assets/img/la-nonna/5.jpeg"
+        ],
+
+        promocion:
+            "Consultá por los servicios disponibles.",
+
+        notaPeriodistica: ""
+
+    },
+
+
+    {
         nombre: "Báez Maldonado y Bolla Consulting",
         categoria: "Consultoría",
         verificada: true,
