@@ -134,7 +134,7 @@ const MIPYMES_DATA = [
     },
 
     {
-        nombre: "ISLA MEDIC SPA S.R.L.",
+        nombre: "ISLA MEDIC S.R.L.",
         categoria: "Servicios",
         verificada: true,
 
