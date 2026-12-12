@@ -117,7 +117,7 @@ if (finas.length) {
 
 
 // ---------- 3) sitemap.xml ----------
-const urls = [{ loc: SITIO + "/", prioridad: "1.0" }]
+const urls = [{ loc: SITIO + "/", prioridad: "1.0" }, { loc: SITIO + "/exportadoras-2026.html", prioridad: "0.7" }]
     .concat(paginas.fichas.map(function (slug) { return { loc: SITIO + "/mipymes/" + slug + "/", prioridad: "0.8" }; }))
     .concat(indexables.map(function (p) { return { loc: SITIO + "/" + p.ruta, prioridad: p.prioridad }; }));
 
@@ -279,3 +279,6 @@ ${filas.join("\n")}
 })();
 
 fs.writeFileSync(archivoIndex, html, "utf8");
+
+// ---------- 6) página "Mipymes Exportadoras 2026" (a partir de js/exportadoras-data.js) ----------
+require("./exportadoras.js").escribir();

@@ -1,0 +1,14 @@
+MIPYMES EXPORTADORAS 2026 - qué se agrega
+
+NUEVOS:  exportadoras-2026.html, css/exportadoras.css, js/exportadoras-data.js,
+         tools/exportadoras.js, assets/exportadoras/ (logo, 3 fotos, imagen para compartir)
+CAMBIAN: index.html (franja en la portada + enlace "Exportadoras 2026" en menú y pie),
+         css/styles.css (estilos de la franja, al final), tools/generar-seo.js, sitemap.xml
+
+Para corregir un nombre, sumar una foto o un ganador: editá js/exportadoras-data.js y corré
+    node tools/generar-seo.js
+Luego subí todo (git add . / commit / push).
+
+Si ya tocaste index.html o css/styles.css después del último zip, no los pises:
+copiá solo el bloque "FRANJA" de index.html (antes de la sección #mipymes), los dos enlaces del menú
+y el bloque "FRANJA MIPYMES EXPORTADORAS 2026" al final de css/styles.css.
