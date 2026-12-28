@@ -51,6 +51,46 @@
 const MIPYMES_DATA = [
 
     {
+        nombre: "Santo Yvoty",
+        categoria: "Artesanía",
+        verificada: true,
+
+        descripcion:
+            "Emprendimiento paraguayo dedicado a la elaboración artesanal de cosméticos naturales, productos para el cuidado personal y aromas para el hogar.",
+
+        descripcionLarga: [
+            "Santo Yvoty nació el 5 de agosto de 2024, en la cocina de la casa de Nilsa Elizabeth Cáceres, como una alternativa para reinventarse ante un momento familiar difícil. Lo que comenzó con la elaboración de jabones artesanales se transformó en una marca paraguaya de cosmética natural, que apuesta por productos hechos a mano con extractos y plantas. Su catálogo incluye jabones herbales —su producto estrella, disponible en 16 variedades—, cremas faciales y corporales, body splash, sales de baño, velas, difusores y aromas textiles.",
+            "Actualmente, Santo Yvoty cuenta con una tienda propia en Ciudad del Este, ocho puntos de venta aliados y una red de más de 40 revendedoras en distintos puntos del país. Además, ofrece sets de regalo y obsequios corporativos personalizados. La marca también busca destacar su identidad paraguaya mediante colecciones con nombres en guaraní y colaboraciones con artesanas locales. Entre sus planes están ampliar su capacidad de producción, desarrollar nuevas líneas de cosmética natural, llegar a más mercados y fortalecer su red de revendedoras a través de capacitaciones, con la meta de llevar sus productos incluso al exterior."
+        ],
+
+        ubicacion: "Ciudad del Este, Paraguay",
+
+        whatsapp: "595982758063",
+
+        instagram: "https://www.instagram.com/santoyvoty/",
+
+        productoImagen:
+            "./assets/img/santo-yvoty/principal.jpeg",
+
+        perfilImagen:
+            "./assets/img/santo-yvoty/perfil.png",
+
+        fotosCarrusel: [
+            "./assets/img/santo-yvoty/principal.jpeg",
+            "./assets/img/santo-yvoty/2.jpeg",
+            "./assets/img/santo-yvoty/3.jpeg",
+            "./assets/img/santo-yvoty/4.jpeg",
+            "./assets/img/santo-yvoty/5.jpeg"
+        ],
+
+        promocion:
+            "Consultá por los servicios disponibles.",
+
+        notaPeriodistica: ""
+
+    },
+    
+    {
         nombre: "La Nonna Goya Eventos",
         categoria: "Organización de eventos",
         verificada: true,
