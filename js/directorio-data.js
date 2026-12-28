@@ -210,8 +210,8 @@ const DIRECTORIO_DATA = [
     {nombre: "Estilo con ysa - Tu tienda plus size", rubro: "Moda y diseño", red: "Instagram", usuario: "estiloconysa_prendascasules"},
     {nombre: "Benzo Café", rubro: "Gastronomía", red: "Instagram", usuario: "benzocafe.py"},
     {nombre: "Hand", rubro: "Servicios", red: "Instagram", usuario: "hand.py"},
-    {nombre: "Te Ubican – Creative Media", rubro: "Servicios", red: "Instagram", usuario: "te_ubican"}
-
+    {nombre: "Te Ubican – Creative Media", rubro: "Servicios", red: "Instagram", usuario: "te_ubican"},
+    {nombre: "Santo Yvoty", rubro: "Artesanía", red: "Instagram", usuario: "santoyvoty"}
 
     // PENDIENTE (el usuario figura «por verificar» en la planilla): descomentá la línea cuando se confirme
     // {nombre: "Encantada Chic", rubro: "Moda y diseño", red: "Instagram", usuario: "encantadachic"},
